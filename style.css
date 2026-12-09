@@ -110,13 +110,6 @@ body {
   padding: 0 1.5rem;
 }
 
-@media (min-width: 800px) {
-  .content {
-    grid-template-columns: 1.4fr 1fr;
-    align-items: start;
-  }
-}
-
 .info {
   background: #fff;
   border-radius: 8px;
