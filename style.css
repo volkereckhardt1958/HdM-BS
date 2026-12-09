@@ -75,10 +75,11 @@ body {
   font-weight: 400;
 }
 
-/* Foto ueber volle Breite, direkt am Hero */
+/* Foto auf Breite der Inhalts-/Berichtsspalte begrenzt */
 .photo-full {
   width: 100%;
-  margin: 0;
+  max-width: 1000px;
+  margin: 0 auto;
   line-height: 0;
 }
 
