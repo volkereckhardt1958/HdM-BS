@@ -85,8 +85,10 @@ body {
 .gebaeude {
   width: 100%;
   height: auto;
-  display: block;
+  max-height: 85vh;
   object-fit: cover;
+  object-position: center 45%;
+  display: block;
 }
 
 .caption {
