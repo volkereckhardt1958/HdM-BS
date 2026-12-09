@@ -282,9 +282,8 @@ body {
 .event-photo img {
   width: 100%;
   height: auto;
-  border-radius: 8px;
   display: block;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
 }
 
 .event-photo figcaption {
