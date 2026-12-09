@@ -274,6 +274,25 @@ body {
   margin-bottom: 1.1rem;
 }
 
+.event-photo {
+  margin: 0 0 1.5rem;
+}
+
+.event-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.event-photo figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  color: #8a837a;
+  line-height: 1.5;
+}
+
 .event h3 {
   margin: 2rem 0 1rem;
   font-size: 1.25rem;
